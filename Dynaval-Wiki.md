@@ -1,3 +1,3 @@
-[Discord](https://discord.gg/rMBFpEMa)
+#****[Discord](https://discord.gg/rMBFpEMa)
 # Commands
 # Value
