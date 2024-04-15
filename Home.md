@@ -1,3 +1,2 @@
 # [Discord](https://discord.gg/rMBFpEMa)
-# Commands
-# Value
+[Dynacal Wiki](https://github.com/Bais-dynavla/Dynaval/wiki/Dynaval-Wiki)
