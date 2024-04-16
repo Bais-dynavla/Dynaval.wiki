@@ -1,5 +1,0 @@
-> get slot value
-* Example：
-
-***
-
