@@ -1,1 +1,2 @@
-> [HCMD]、[SCMD]
+# [HCMD]、[SCMD]
+> _
