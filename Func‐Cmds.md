@@ -20,7 +20,7 @@
 ***
 
 
-# **shirinkselect**
+# **shrinkselect**
 > 收缩方形选区到合适尺寸
 * Example：
 
