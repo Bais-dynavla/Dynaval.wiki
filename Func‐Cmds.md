@@ -15,6 +15,8 @@
 # **maxminspeed**
 > 在最大速度跟最小速度之间切换
 * Example：
+![Gifff](https://github.com/Bais-dynavla/Image/blob/main/GIF.gif)
+
 
 ***
 
