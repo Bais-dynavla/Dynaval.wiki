@@ -1,6 +1,6 @@
 # **[D]**
-> 获取玩家到目标方块的距离/n
->
+> 获取玩家到目标方块的距离
+> Get the distance from the player to the target block
 * Example：
 
 ***
