@@ -1,3 +1,10 @@
+# **在这里可以找到这些配置**
+# **You can find these configurations here**
+
+
+***
+
+
 # **TargetMaxScanDistance**
 > ### 玩家视线扫描可以到达的最远距离  
 > ### The maximum distance that the player’s line of sight can scan  
