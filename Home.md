@@ -4,3 +4,7 @@
 > [Fabric Dynaval 1.20.4+](patreon.com/Bais_Tools)
 # Wiki
 > [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)
+> [Func-Cmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)
+> [Func-Value](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)
+> [Func-KeyCmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyCmds)
+> [Pro-Func-Viewport](https://github.com/Bais-dynavla/Dynaval/wiki/Pro%E2%80%90Func%E2%80%90Viewport)
