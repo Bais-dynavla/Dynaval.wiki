@@ -1,47 +1,51 @@
-# **首先打开配置界面[Key_Bind]，然后找到Quick Key，点击！！！**
+> **在这里可以找到这些配置**  
+> **You can find these configurations here**  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openconfiggui.png)  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openquickkey.png)
+
 
 ***
 
-* Example：
 
 # **Add Shortcut Key**
-> 添加快捷键
-* Example：
+> 添加快捷键  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
 
 ***
 
 
 # **Delete**
->删除快捷键
-* Example：
+>删除快捷键  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/delete.png)
+
 
 ***
 
 
 # **BanUseItem**
-> 禁止使用物品
-* Example：
+> 禁止使用物品  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/banbreak.png)
 
 ***
 
 
 # **Key**
-> 键盘按键[点击后按下按键]
-* Example：
+> 键盘按键[点击后按下按键]  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/key.png)
 
 ***
 
 
 # **Mouse**
-> 鼠标按键[点击选择]
-* Example：
+> 鼠标按键[点击选择]  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/mouse.png)
 
 ***
 
 
 # **指令**
-> 输入消息
-* Example：
+> 输入消息  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/cmd.png)
 
 ***
 
