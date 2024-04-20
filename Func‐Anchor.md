@@ -11,8 +11,8 @@
 ***
 
 
-### **在这里可以找到这些配置**
-### **You can find these configurations here**
+> **在这里可以找到这些配置**  
+> **You can find these configurations here**
 ![](https://github.com/Bais-dynavla/Image/blob/main/config/openconfiggui.png)
 
 
