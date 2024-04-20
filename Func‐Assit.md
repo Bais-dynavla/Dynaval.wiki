@@ -5,77 +5,77 @@
 ***
 
 
-# **TargetItemDraw**
+# **Target Item Draw**
 > 是否在准星位置绘制目标方块Item
 * Example：
 
 ***
 
 
-# **TargetModel**
+# **Target Model**
 > 准星位置显示类型
 * Example：
 
 ***
 
 
-# **InfoOnOff**
+# **Info On Off**
 > 信息显示开关
 * Example：
 
 ***
 
 
-# **BanUseItem**
+# **Ban Use Item**
 > 禁止使用物品以及破坏方块
 * Example：
 
 ***
 
 
-# **ReplaceBlock**
+# **Replace Block**
 > 将放置修改为方块替换放置
 * Example：
 
 ***
 
 
-# **BanRecordCmd**
+# **Ban Record Cmd**
 > 禁止记录指令
 * Example：
 
 ***
 
 
-# **BanOpenBlockGui**
+# **Ban Open Block Gui**
 > 禁止打开带有Gui的方块
 * Example：
 
 ***
 
 
-# **Reset[+/-]**
+# **Reset [+/-]**
 > 重置递归参数
 * Example：
 
 ***
 
 
-# **ClientTime**
+# **Client Time**
 > 客户端游戏时间
 * Example：
 
 ***
 
 
-# **ClientWeather**
+# **Client Weather**
 > 客户端天气
 * Example：
 
 ***
 
 
-# **ClientNightVision**
+# **Client Night Vision**
 > 客户端夜视
 * Example：
 
