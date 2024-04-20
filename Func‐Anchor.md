@@ -28,10 +28,18 @@
 ***
 
 
+# **Anchor Model**
+> Anchor display mode
+> Delete all anchors in the current world  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/anchorshow.png)
+
+
+***
+
+
 # **Delete World/All Acnhor!**
 > 删除当前世界或者全部的锚点  
 > Delete all anchors in the current world  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/deleteworldallanchor.png)
-
 
 
