@@ -1,5 +1,5 @@
 # **Message Util**
-> 所有消息将带有`[复制][提示][使用]`_**[如果要发送指令，请一定要在符号“/”前加上“.”]  **_
+> 所有消息将带有`[复制][提示][使用]`_[如果要发送指令，请一定要在符号“/”前加上“.”]_
 > ![](https://github.com/Bais-dynavla/Image/blob/main/assit/message.gif)
 
 
