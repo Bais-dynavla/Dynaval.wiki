@@ -89,7 +89,7 @@
 
 # **Client Time**
 > 客户端游戏时间  
-> Client game time
+> Client game time  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/assit/clienttime.gif)
 
 ***
@@ -97,7 +97,7 @@
 
 # **Client Weather**
 > 客户端天气  
-> Client weather
+> Client weather  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/assit/clientweather.gif)
 
 ***
@@ -105,7 +105,7 @@
 
 # **Client Night Vision**
 > 客户端夜视  
-> Client night vision
+> Client night vision  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/assit/clientnight.gif)
 
 
