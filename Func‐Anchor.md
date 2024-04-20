@@ -7,10 +7,16 @@
 
 # **AnchorDelete**
 > 删除瞄准的锚点！
-* Example：
 
 ***
 
+
+### **在这里可以找到这些配置**
+### **You can find these configurations here**
+![](https://github.com/Bais-dynavla/Image/blob/main/config/openconfiggui.png)
+
+
+***
 
 
 # **Delete World/All Acnhor!**
