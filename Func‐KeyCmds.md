@@ -7,14 +7,18 @@
 ***
 
 
-# **Default Button**
-> 添加按钮后的默认状态  
-> > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/default.png)
-
-
 # **Add Shortcut Key**
 > 添加快捷键  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
+
+
+***
+
+
+# **Default Button**
+> 添加按钮后的默认状态  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/default.png)
+
 
 ***
 
