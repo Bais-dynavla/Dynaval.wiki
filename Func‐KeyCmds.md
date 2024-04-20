@@ -52,7 +52,7 @@
 ***
 
 
-# **指令**
+# **Message**
 > 输入消息  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/cmd.png)
 
