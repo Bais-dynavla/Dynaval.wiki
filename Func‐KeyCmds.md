@@ -18,7 +18,7 @@
 ***
 
 
-# **BanBreakSet**
+# **BanUseItem**
 > 禁止使用物品
 * Example：
 
