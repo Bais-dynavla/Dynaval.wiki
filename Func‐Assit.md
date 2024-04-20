@@ -1,4 +1,4 @@
-# **Message Copy/Suggest/UseCmd**
+# **Message Util**
 > 所有消息将带有复制、提示以及执行[如果要发送指令，请一定要在符号“/”前加上“.”]
 * Example：
 
