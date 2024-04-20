@@ -37,7 +37,7 @@
 ***
 
 
-# **Delete World/All Acnhor!**
+# **Delete World/All Anchor!**
 > 删除当前世界或者全部的锚点  
 > Delete all anchors in the current world  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/deleteworldallanchor.png)
