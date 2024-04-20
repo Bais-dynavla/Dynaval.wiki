@@ -1,12 +1,16 @@
 # **Anchor X Y Z**
 > 添加锚点
 * Example：anchor 10 10 10
+> ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/add.gif)
 
 ***
 
 
 # **AnchorDelete**
 > 删除瞄准的锚点！
+* Example：anchordelete
+> ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/delete.gif)
+
 
 ***
 
