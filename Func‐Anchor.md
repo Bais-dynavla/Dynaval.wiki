@@ -5,3 +5,10 @@
 ***
 
 
+# **Delete World/All Acnhor!**
+> 删除当前世界或者全部的锚点
+* Example：
+
+***
+
+
