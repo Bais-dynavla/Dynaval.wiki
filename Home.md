@@ -3,4 +3,4 @@
 # Download Mods
 > [Fabric Dynaval 1.20.4+](patreon.com/Bais_Tools)
 # Wiki
-> [Func‐Assit]https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit
+> [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)
