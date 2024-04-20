@@ -12,7 +12,7 @@
 
 
 > **在这里可以找到这些配置**  
-> **You can find these configurations here**
+> **You can find these configurations here**  
 ![](https://github.com/Bais-dynavla/Image/blob/main/config/openconfiggui.png)
 
 
@@ -21,6 +21,7 @@
 
 # **Delete World/All Acnhor!**
 > 删除当前世界或者全部的锚点
+> ![](https://github.com/Bais-dynavla/Image/blob/main/anchor/deleteworldallanchor.png)
 
 
 
