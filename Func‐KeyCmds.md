@@ -23,6 +23,13 @@
 ***
 
 
+# **Example**   
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.png)
+
+
+***
+
+
 # **Delete**
 >删除快捷键  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/delete.png)
