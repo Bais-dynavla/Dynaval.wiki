@@ -9,7 +9,7 @@
 
 # **Add Shortcut Key**
 > 添加快捷键  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.gif)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
 
 
 ***
@@ -24,7 +24,7 @@
 
 
 # **Example**   
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.png)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.gif)
 
 
 ***
