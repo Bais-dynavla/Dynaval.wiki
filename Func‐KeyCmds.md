@@ -9,6 +9,7 @@
 
 # **Add Shortcut Key**
 > 添加快捷键  
+> Add shortcut key  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
 
 
@@ -17,6 +18,7 @@
 
 # **Default Button**
 > 添加按钮后的默认状态  
+> Default state after adding a button  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/default.png)
 
 
@@ -32,6 +34,7 @@
 
 # **Delete**
 >删除快捷键  
+> Delete shortcut key  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/delete.png)
 
 
@@ -40,6 +43,7 @@
 
 # **BanUseItem**
 > 禁止使用物品  
+> Prohibit the use of items  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/banbreak.png)
 
 ***
@@ -47,20 +51,23 @@
 
 # **Key**
 > 键盘按键[点击后按下按键]  
+> Keyboard key [Press the key after clicking]  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/key.png)
 
 ***
 
 
 # **Mouse**
-> 鼠标按键[点击选择]  
+> 鼠标按键[点击选择] [如果为“-”则按下Key即可生效！]   
+> Mouse button [Click to select] [If it is “-”, it will take effect when the Key is pressed!]  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/mouse.png)
 
 ***
 
 
-# **Message**
-> 输入消息  
+# **Text**
+> 指令或者消息  
+> Command Or Message  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/cmd.png)
 
 
