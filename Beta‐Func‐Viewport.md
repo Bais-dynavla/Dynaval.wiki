@@ -1,25 +1,13 @@
 > **在这里可以找到这些配置**  
 > **You can find these configurations here**  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openconfiggui.png)  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openquickkey.png)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/openconfiggui.png)  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/openviewconfig.png)
 
 
 ***
 
 
-# **Add Shortcut Key**
-> 添加快捷键  
-> Add shortcut key  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
-
-
-***
-
-
-# **Default Button**
-> 添加按钮后的默认状态  
-> Default state after adding a button  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/default.png)
+> **下蹲可以使画面左右镜像，按住疾跑可以使画面上下镜像**  
 
 
 ***
@@ -32,44 +20,50 @@
 ***
 
 
-# **Delete**
->删除快捷键  
-> Delete shortcut key  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/delete.png)
+# **Show**
+>是否绘制小视图？
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/show.png)
 
 
 ***
 
 
-# **BanUseItem**
-> 禁止使用物品  
-> Prohibit the use of items  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/banbreak.png)
+# **Desaturate**
+>是否将画面去色？
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/blackwhite.png)
+
 
 ***
 
 
-# **Key**
-> 键盘按键[点击后按下按键]  
-> Keyboard key [Press the key after clicking]  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/key.png)
+# **XY Location**
+>画面的绘制起点
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/xlocation.png)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/ylocation.png)
+
 
 ***
 
 
-# **Mouse**
-> 鼠标按键[点击选择] [如果为“-”则按下Key即可生效！]   
-> Mouse button [Click to select] [If it is “-”, it will take effect when the Key is pressed!]  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/mouse.png)
+# **Blur**
+> 模糊画面[需要关闭Ui后生效]   
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/blur.png)
+
 
 ***
 
 
-# **Text**
-> 指令或者消息  
-> Command Or Message  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/cmd.png)
+# **Size**
+> 设置画面尺寸[需要关闭Ui后生效]   
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/size.png)
 
+
+***
+
+
+# **Flush Tick**
+> 刷新速度[会影响游戏性能！]   
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/flush.png)
 
 
 
