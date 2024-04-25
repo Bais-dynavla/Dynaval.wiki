@@ -21,7 +21,7 @@
 
 
 # **Show**
->是否绘制小视图？
+>是否绘制小视图？  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/show.png)
 
 
@@ -29,7 +29,7 @@
 
 
 # **Desaturate**
->是否将画面去色？
+>是否将画面去色？  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/blackwhite.png)
 
 
@@ -37,7 +37,7 @@
 
 
 # **XY Location**
->画面的绘制起点
+>画面的绘制起点  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/xlocation.png)  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/ylocation.png)
 
