@@ -38,7 +38,7 @@
 
 # **XY Location**
 >画面的绘制起点
-> ![](https://github.com/Bais-dynavla/Image/blob/main/view/xlocation.png)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/xlocation.png)  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/ylocation.png)
 
 
