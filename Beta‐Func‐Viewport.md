@@ -14,7 +14,7 @@
 
 
 # **Example**   
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.gif)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/view/exp.gif)
 
 
 ***
