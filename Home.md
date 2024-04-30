@@ -1,6 +1,6 @@
 # [Discord](https://discord.gg/KARPHPJD95)
 # Download  
-> ### [Fabric Dynaval 1.20.4+](patreon.com/Bais_Tools)
+> ### [Fabric Dynaval 1.20.4+](patreon.com/bais_tools)
 # Wiki
 > ### [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
 > ### [Func-Cmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
