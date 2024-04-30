@@ -1,4 +1,4 @@
-# [Discord](https://discord.gg/rMBFpEMa)
+# [Discord](https://discord.gg/KARPHPJD95)
 # Download  
 > ### [Fabric Dynaval 1.20.4+](patreon.com/Bais_Tools)
 # Wiki
