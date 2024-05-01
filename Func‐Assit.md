@@ -1,6 +1,6 @@
 # **Message Util**
-> 所有消息将带有`[复制][提示][使用]`_[如果要发送指令，请一定要在符号“/”前加上“.”]_  
-> All messages will come with [CopyToClipboard][Suggestion][SendCommand] [If you want to send a command, be sure to add a “.” before the “/”] !  
+> 所有消息将带有`[复制][提示][使用]`_[如果要发送指令，请一定要在符号“/”前加上“.”,如果需要发送无修改的指令，请在消息结尾带上“!”]_  
+> All messages will come with [CopyToClipboard][Suggestion][SendCommand] [If you want to send a command, be sure to add a “.” before the “/”.If you need to send an unmodified command, please end the message with “!”] !  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/assit/message.gif)
 
 
