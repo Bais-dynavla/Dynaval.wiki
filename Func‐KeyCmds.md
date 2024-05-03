@@ -59,8 +59,8 @@
 
 
 # **Key2**
-> 键盘按键[点击后按下按键]，Key1必须不为-1才会有效！并且必须先按下Key1，key2才会进行检查
-> Keyboard key [press the key after clicking], Key1 must not be -1 to be effective! And Key1 must be pressed first, then key2 will be checked
+> 键盘按键[点击后按下按键]，Key1必须不为-1才会有效！并且必须先按下Key1，key2才会进行检查  
+> Keyboard key [press the key after clicking], Key1 must not be -1 to be effective! And Key1 must be pressed first, then key2 will be checked  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/quick/key2.png)
 
 
