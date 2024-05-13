@@ -8,7 +8,7 @@
 
 
 > **下蹲可以使画面左右镜像，按住疾跑可以使画面上下镜像**  
-> **Should a small view be drawn?**  
+> **Crouching can mirror the screen left and right, holding sprint can mirror the screen up and down**  
 
 
 ***
@@ -23,6 +23,7 @@
 
 # **Show**
 > 是否绘制小视图？  
+> Should a small view be drawn ?  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/view/show.png)
 
 
