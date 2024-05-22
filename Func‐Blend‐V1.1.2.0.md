@@ -6,6 +6,13 @@
 ***
 
 
+> **功能说明：当你按下绑定按键后，如果你手持的物品，以及瞄准的方块，在颜色库中有颜色，则会将目标方块作为前景色，手持方块作为背景色，进行混合，向左为多模式混合，向右为Alpha混合**  
+> **You can find these configurations here**  
+
+
+***
+
+
 # **Example**   
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/exp.gif)
 
@@ -13,10 +20,10 @@
 ***
 
 
-# **Delete**
->删除快捷键  
-> Delete shortcut key  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/delete.png)
+# **Alpha**
+> 当按下按键后，从开始位置（包括此位置）向右都属于Alpha混合模式 
+>   
+> ![](https://github.com/Bais-dynavla/Image/blob/main/blend/alpha.png)
 
 
 ***
