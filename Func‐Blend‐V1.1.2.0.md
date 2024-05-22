@@ -1,32 +1,13 @@
 > **在这里可以找到这些配置**  
 > **You can find these configurations here**  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openconfiggui.png)  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/openquickkey.png)
-
-
-***
-
-
-# **Add Shortcut Key**
-> 添加快捷键  
-> Add shortcut key  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/addbutton.png)
-
-
-***
-
-
-# **Default Button**
-> 添加按钮后的默认状态  
-> Default state after adding a button  
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/default.png)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/blend/bind.png)  
 
 
 ***
 
 
 # **Example**   
-> ![](https://github.com/Bais-dynavla/Image/blob/main/quick/exp.gif)
+> ![](https://github.com/Bais-dynavla/Image/blob/main/blend/exp.gif)
 
 
 ***
