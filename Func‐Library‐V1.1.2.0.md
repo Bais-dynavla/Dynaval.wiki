@@ -8,8 +8,8 @@
 
 
 # **Default**
-> 默认状态  
-> Default state  
+> 默认状态（可以按住鼠标右键拖拽移动）  
+> Default state (You can hold down the right mouse button to drag and move)   
 > ![](https://github.com/Bais-dynavla/Image/blob/main/library/def.png)
 
 
