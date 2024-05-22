@@ -3,6 +3,7 @@
 > Only Client Install ！！！  
 > ### [Fabric Dynaval 1.20.4+](patreon.com/bais_)
 # Wiki
+> If you don’t understand, you can find me on Discord.  
 > ### [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
 > ### [Func-Cmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
 > ### [Func-Value](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)  
