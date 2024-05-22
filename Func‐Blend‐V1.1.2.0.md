@@ -32,7 +32,7 @@
 
 
 # **Mode**
-> 当按下按键后，从开始位置（不包括此位置）向左都属于多模式混合，排列分别为(从左往右)：
+> 当按下按键后，从开始位置（不包括此位置）向左都属于多模式混合，排列分别为(从左往右):  
 > After pressing the key, from the starting position (excluding this position) to the left are all multi-mode blending, arranged from left to right:  
 > 1. 划分_Divide
 > 2. 减去_Subtract
