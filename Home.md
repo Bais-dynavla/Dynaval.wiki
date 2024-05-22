@@ -1,6 +1,6 @@
 # [Discord](https://discord.gg/KARPHPJD95)
 # Download
-> Only client install  
+> Only Client Install ！！！  
 > ### [Fabric Dynaval 1.20.4+](patreon.com/bais_)
 # Wiki
 > ### [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
