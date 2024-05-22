@@ -3,7 +3,7 @@
 > ![](https://github.com/Bais-dynavla/Image/blob/main/modalpha.png)  
 > Only Client Install ！！！  
 > ### [Fabric Dynaval 1.20.4+](patreon.com/bais_)
-# Wiki
+# Wiki![](https://github.com/Bais-dynavla/Image/blob/main/modalpha.png)
 > ![](https://github.com/Bais-dynavla/Image/blob/main/modalpha.png)  
 > If you don’t understand, you can find me on Discord.  
 > ### [Func‐Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
