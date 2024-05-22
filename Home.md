@@ -1,6 +1,6 @@
 # [Discord](https://discord.gg/KARPHPJD95)
 # Download  
-> > ![](https://github.com/Bais-dynavla/Image/blob/main/modalpha.png)  
+> ![](https://github.com/Bais-dynavla/Image/blob/main/modalpha.png)  
 > Only Client Install ！！！  
 > ### [Fabric Dynaval 1.20.4+](patreon.com/bais_)
 # Wiki
