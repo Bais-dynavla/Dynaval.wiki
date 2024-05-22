@@ -25,7 +25,7 @@
 
 # **True**
 > 开启状态（鼠标左键点击即可） 
-> 
+> Open state (can be clicked with the left mouse button)  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/library/on.png)
 
 
@@ -34,5 +34,5 @@
 
 # **False**
 > 关闭状态（鼠标左键点击即可）  
-> 
+> Closed state (can be clicked with the left mouse button)  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/library/off.png)
