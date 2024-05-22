@@ -1,5 +1,5 @@
-# @功能已被移除！
-# “@The feature has been removed!”
+_@功能已被移除！_  
+_“@The feature has been removed!”_  
 # **cancel**
 > 取消线程池所有任务[任务并不会立刻终止！]  
 > Cancel all tasks in the thread pool [Tasks will not terminate immediately!]  
