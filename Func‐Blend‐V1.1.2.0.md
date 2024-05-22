@@ -52,5 +52,4 @@
 > 19. 正片叠底_Multiply
 > 20. 变暗_Darken  
 > 21+. Alpha_透明度
->
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/mode.png)
