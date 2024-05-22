@@ -6,8 +6,8 @@
 ***
 
 
-> **功能说明**  
-> **Function Description**  
+# **功能说明**  
+# **Function Description**  
 > **当你按下绑定按键后，如果你手持的物品，以及瞄准的方块，在颜色库中有颜色，则会将目标方块作为前景色，手持方块作为背景色，进行混合，向左为多模式混合，向右为Alpha混合**  
 > **When you press the bound key, if the item you are holding and the block you are aiming at have colors in the color library, the target block will be used as the foreground color and the held block as the background color for blending. To the left is multi-mode blending, to the right is Alpha blending**
 
