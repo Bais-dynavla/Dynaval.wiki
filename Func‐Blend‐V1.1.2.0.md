@@ -50,7 +50,7 @@
 > 17. 线性加深_Linear Burn
 > 18. 颜色加深_Color Burn
 > 19. 正片叠底_Multiply
-> 20. 变暗_Darken
+> 20. 变暗_Darken  
 > 21-End. Alpha_透明度
 >
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/mode.png)
