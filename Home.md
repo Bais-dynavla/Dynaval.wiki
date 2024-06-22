@@ -103,10 +103,10 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 > ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
 > ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
 > ### [锚点](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Anchor)
-> ### [混色](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Blend%E2%80%90V1.1.2.0)
+> ### [混色](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Blend%E2%80%90)
 > ### [快捷键](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyCmds)  
 > ### [动态参数](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)  
 > ### [按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyBind)  
-> ### [颜色管理](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Library%E2%80%90V1.1.2.0)
+> ### [颜色管理](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Library%E2%80%90)
 > ### [略缩视图](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Viewport)
 
