@@ -86,5 +86,5 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 >
 > **Youtube：**[视频教程](https://www.youtube.com/channel/UCJ1M2jMLTW3inYL-QgiukVQ)
 >
-> **QQ群：**786395598
+> **QQ群：**[786395598]()
 
