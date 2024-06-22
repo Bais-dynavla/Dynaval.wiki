@@ -48,15 +48,39 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 `//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
 
 &nbsp;  
-## 不兼容
+# 特点介绍   
+
+> [!NOTE]
+>
+> - [ ] 在此章中我挑选了部分功能进行介绍，如果有兴趣了解全部，可以前往WIKI查看。
+
+### 	◉特殊方块
+
+你将可以`获取方块任意状态的物品`，并且它会根据你的视线进行旋转，这些物品本身是无法直接使用的，所以需要一些指令权限，例如：`setblock`、`fill`、`sphere`、`pos1+pos2+set`。
 
 > [!WARNING]
 >
-> **我暂时无法修复它们！**
->
-> 1、使用Iris开启光影，会导致略缩图中绘制玩家的手！因此，我取消了光影渲染的玩家手模型！
->
-> 2、如果客户端上安装了Axiom，会导致//pos1/2 X,Y,Z格式的指令不可用，自动选区会无法执行！
+> 你必须要拥有其中一条指令的权限！建议是worldedit的sphere指令
+
+
+### 	◉动态参数
+
+假设你输入[TID]，它会`返回对准的方块ID、state`，假设此时你对准的是草方块，此时你输入指令
+`//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
+
+&nbsp;  
+# 功能介绍
+
+> ### [Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
+> ### [Cmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
+> ### [Value](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)  
+> ### [Anchor](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Anchor)
+> ### [KeyBind](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyBind)  
+> ### [KeyCmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyCmds)  
+> ### [Viewport](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Viewport)
+> ### [Blend](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Blend%E2%80%90V1.1.2.0)
+> ### [Library](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Library%E2%80%90V1.1.2.0)
+> ### [Config](https://github.com/Bais-dynavla/Dynaval/wiki/Config)
 
 &nbsp;  
 ## 注意事项
