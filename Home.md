@@ -7,9 +7,7 @@
 > 安装要求：`仅客户端`  
 
 &nbsp;  
-&nbsp;  
-## 模组定位
-
+# 模组定位
 Dynaval开发灵感来源于脚本，它的定位更像一个“助手”，它并不像FAWE那样强大，同时它些许功能基于FAWE，在下面的描述中，我会逐渐让你了解它是做什么的，以及它是怎样工作的。
 
  > [!TIP]
@@ -17,9 +15,7 @@ Dynaval开发灵感来源于脚本，它的定位更像一个“助手”，它�
  > `Dynaval的应用场景通常是在服务器中，而不是在客户端中！`
 
 &nbsp;  
-&nbsp;  
-## 工作原理
-
+# 工作原理
 Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现实的，例如：
 
  ```
@@ -30,13 +26,12 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
  >
  > 执行这些操作几乎都是基于`客户端发送的数据包`，以及使用一些`存在的指令`来实现的！`如果没有创造权限，你将不能使用大部分功能，同时服务器需要FAWE！`
 
-&nbsp;  
-&nbsp;  
+&nbsp;    
 # 特点介绍   
 
 > [!NOTE]
 >
-> - [x] 在此章中我挑选了部分功能进行介绍，如果有兴趣了解全部，可以前往WIKI查看。
+> - [ ] 在此章中我挑选了部分功能进行介绍，如果有兴趣了解全部，可以前往WIKI查看。
 
 ### 	◉特殊方块
 
@@ -53,7 +48,6 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 `//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
 
 &nbsp;  
-&nbsp;  
 ## 不兼容
 
 > [!WARNING]
@@ -64,7 +58,6 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 >
 > 2、如果客户端上安装了Axiom，会导致//pos1/2 X,Y,Z格式的指令不可用，自动选区会无法执行！
 
-&nbsp;  
 &nbsp;  
 ## 注意事项
 
@@ -77,22 +70,21 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 > 当你的游戏延迟很高的情况下，模组中的部分移动功能会失效！因为它是不稳定的！
 
 &nbsp;  
-&nbsp;  
 ## 购买须知
 
 > [!TIP]
 >
 > 正如你所见，它并不是一个免费的模组，我不期望所有使用它的人都会支持正版，假如你有能力，我希望你支持正版。如果你觉得这个模组还不错，请帮我多多宣传它！同时，如果你在使用过程中遇到Bug可以向我的Github或者Discord进行反馈！以下是相关链接：
 >
-> **Wiki**：[DynaVal · Bais-dynavla/Dynaval Wiki (github.com)](https://github.com/Bais-dynavla/Dynaval/wiki/DynaVal)
+> **Wiki**：[维基百科](https://github.com/Bais-dynavla/Dynaval/wiki/DynaVal)
 >
-> **Issues：**[Issues · Bais-dynavla/Dynaval (github.com)](https://github.com/Bais-dynavla/Dynaval/issues)
+> **Issues：**[问题反馈](https://github.com/Bais-dynavla/Dynaval/issues)
 >
-> **Discord：https://discord.gg/KARPHPJD95**
+> **Discord：**[点我加入](https://discord.gg/KARPHPJD95)
 >
-> **Patreon：**https://www.patreon.com/bais_
+> **Patreon：**[下载链接]（https://www.patreon.com/bais_）
 >
-> **Youtube：**https://www.youtube.com/channel/UCJ1M2jMLTW3inYL-QgiukVQ
+> **Youtube：**[视频教程]（https://www.youtube.com/channel/UCJ1M2jMLTW3inYL-QgiukVQ）
 >
 > **QQ群：**786395598
 
