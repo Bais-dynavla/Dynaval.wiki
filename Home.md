@@ -69,20 +69,6 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 `//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
 
 &nbsp;  
-# 功能介绍
-
-> ### [Assit](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
-> ### [Cmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
-> ### [Value](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)  
-> ### [Anchor](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Anchor)
-> ### [KeyBind](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyBind)  
-> ### [KeyCmds](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyCmds)  
-> ### [Viewport](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Viewport)
-> ### [Blend](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Blend%E2%80%90V1.1.2.0)
-> ### [Library](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Library%E2%80%90V1.1.2.0)
-> ### [Config](https://github.com/Bais-dynavla/Dynaval/wiki/Config)
-
-&nbsp;  
 ## 注意事项
 
 > [!CAUTION]
@@ -109,4 +95,18 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 > **Youtube：**[视频教程](https://www.youtube.com/channel/UCJ1M2jMLTW3inYL-QgiukVQ)
 >
 > **QQ群：**[786395598]()
+
+&nbsp;  
+# 功能介绍
+
+> ### [配置](https://github.com/Bais-dynavla/Dynaval/wiki/Config)
+> ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Assit)  
+> ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Cmds)  
+> ### [锚点](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Anchor)
+> ### [混色](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Blend%E2%80%90V1.1.2.0)
+> ### [快捷键](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyCmds)  
+> ### [动态参数](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Value)  
+> ### [按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90KeyBind)  
+> ### [颜色管理](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Library%E2%80%90V1.1.2.0)
+> ### [略缩视图](https://github.com/Bais-dynavla/Dynaval/wiki/Func%E2%80%90Viewport)
 
