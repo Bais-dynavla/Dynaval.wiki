@@ -1,38 +1,34 @@
 > **在按键绑定中设置它即可使用**  
-> **You can use it by setting it in the key binding**  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/bind.png)  
 
 
 ***
 
 
-# **功能说明Function Description**  
+# **功能说明**  
 > **当你按下绑定按键后，如果你手持的物品，以及瞄准的方块，在颜色库中有颜色，则会将目标方块作为前景色，手持方块作为背景色，进行混合，向左为多模式混合，向右为Alpha混合**  
-> **When you press the bound key, if the item you are holding and the block you are aiming at have colors in the color library, the target block will be used as the foreground color and the held block as the background color for blending. To the left is multi-mode blending, to the right is Alpha blending**
 
 
 ***
 
 
-# **Example**   
+# **示范**   
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/exp.gif)
 
 
 ***
 
 
-# **Alpha**
+# **透明度**
 > 当按下按键后，从开始位置（包括此位置）向右都属于Alpha混合模式  
-> After pressing the key, from the starting position (including this position) to the right are all Alpha blending modes  
 > ![](https://github.com/Bais-dynavla/Image/blob/main/blend/alpha.png)
 
 
 ***
 
 
-# **Mode**
+# **多模式**
 > 当按下按键后，从开始位置（不包括此位置）向左都属于多模式混合，排列分别为(从左往右):  
-> After pressing the key, from the starting position (excluding this position) to the left are all multi-mode blending, arranged from left to right:  
 > 1. 划分_Divide
 > 2. 减去_Subtract
 > 3. 排除_Exclusion
