@@ -48,27 +48,6 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 `//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
 
 &nbsp;  
-# 特点介绍   
-
-> [!NOTE]
->
-> - [ ] 在此章中我挑选了部分功能进行介绍，如果有兴趣了解全部，可以前往WIKI查看。
-
-### 	◉特殊方块
-
-你将可以`获取方块任意状态的物品`，并且它会根据你的视线进行旋转，这些物品本身是无法直接使用的，所以需要一些指令权限，例如：`setblock`、`fill`、`sphere`、`pos1+pos2+set`。
-
-> [!WARNING]
->
-> 你必须要拥有其中一条指令的权限！建议是worldedit的sphere指令
-
-
-### 	◉动态参数
-
-假设你输入[TID]，它会`返回对准的方块ID、state`，假设此时你对准的是草方块，此时你输入指令
-`//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
-
-&nbsp;  
 ## 注意事项
 
 > [!CAUTION]
