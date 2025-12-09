@@ -1,11 +1,11 @@
  
 # 功能
 
+> ### [特殊方块](https://github.com/Bais-dynavla/Dynaval/wiki/%E7%89%B9%E6%AE%8A%E6%96%B9%E5%9D%97)  
 > ### [[BETA]辅助](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%BE%85%E5%8A%A9)  
 > ### [[BETA]指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
 > ### [[BETA]混色](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%B7%B7%E8%89%B2)
 > ### [[BETA]快捷键](https://github.com/Bais-dynavla/Dynaval/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE)  
-> ### [特殊方块](https://github.com/Bais-dynavla/Dynaval/wiki/%E7%89%B9%E6%AE%8A%E6%96%B9%E5%9D%97)  
 > ### [[BETA]动态参数](https://github.com/Bais-dynavla/Dynaval/wiki/%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0)  
 > ### [[BETA]按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%89%E9%94%AE%E7%BB%91%E5%AE%9A)  
 > ### [[BETA]颜色管理](https://github.com/Bais-dynavla/Dynaval/wiki/%E9%A2%9C%E8%89%B2%E5%BA%93)
