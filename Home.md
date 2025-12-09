@@ -1,5 +1,5 @@
 &nbsp;  
-# 功能介绍
+# 功能
 
 > ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%BE%85%E5%8A%A9)  
 > ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
