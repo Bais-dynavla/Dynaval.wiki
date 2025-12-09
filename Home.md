@@ -58,10 +58,8 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 
 > ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%BE%85%E5%8A%A9)  
 > ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
-> ### [锚点](https://github.com/Bais-dynavla/Dynaval/wiki/%E9%94%9A%E7%82%B9)
 > ### [混色](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%B7%B7%E8%89%B2)
 > ### [快捷键](https://github.com/Bais-dynavla/Dynaval/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE)  
-> ### [放大镜](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%94%BE%E5%A4%A7%E9%95%9C)  
 > ### [特殊方块](https://github.com/Bais-dynavla/Dynaval/wiki/%E7%89%B9%E6%AE%8A%E6%96%B9%E5%9D%97)  
 > ### [动态参数](https://github.com/Bais-dynavla/Dynaval/wiki/%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0)  
 > ### [按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%89%E9%94%AE%E7%BB%91%E5%AE%9A)  
