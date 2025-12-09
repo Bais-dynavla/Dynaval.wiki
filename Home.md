@@ -37,8 +37,6 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 > [!CAUTION]
 >
 > 在部分服务器中，发送消息过快，会导致您被踢出服务器！
->
-> 当你的游戏延迟很高的情况下，模组中的部分移动功能会失效！因为它是不稳定的！
 
 &nbsp;  
 ## 其它链接
@@ -53,9 +51,7 @@ Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现�
 >
 > **Discord：**[点我加入](https://discord.gg/KARPHPJD95)
 >
-> **Patreon：**[下载链接](https://patreon.com/bais_?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
->
-> **Youtube：**[视频教程](https://www.youtube.com/channel/UCJ1M2jMLTW3inYL-QgiukVQ)
+> **Patreon：**[赞助支持](https://patreon.com/bais_?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink)
 
 &nbsp;  
 # 功能介绍
