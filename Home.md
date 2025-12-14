@@ -1,7 +1,7 @@
  
 # 功能
 # CURSEFORGE user-manual
-> ### [通用手册]()
+> ### [通用手册](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
 # BETA WIKI
 > ### [特殊方块](https://github.com/Bais-dynavla/Dynaval/wiki/%E7%89%B9%E6%AE%8A%E6%96%B9%E5%9D%97)  
 > ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%BE%85%E5%8A%A9)  
