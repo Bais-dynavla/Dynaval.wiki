@@ -12,13 +12,11 @@ This mod lets you use blocks in different states more conveniently!
 
 ## ⚙ How to Use
 
-### Key Bind
-- Hotkey: "Get Target Block" (customizable in settings)  
-- Tip: Sneak + Use "Get Target Block" to get the block with its state as an item!  
+- Hotkey: "Get Target Block"
+![key](https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png?raw=true)  
+- Sneak + Use "Get Target Block" to get the block with its state as an item!  
+[preview](https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif?raw=true)
 
-### Preview
-- Bind Key Screenshot: ![key](https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png?raw=true)  
-- Demo GIF: [https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif](https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif)  
 
 ### Commands
 - Change hand item state: `/dynaval topBottom` or `/dynaval rotate`  
