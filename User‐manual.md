@@ -1,5 +1,4 @@
 # DYNAVAL
-This mod lets you use blocks in different states more conveniently!
 
 ---
 
