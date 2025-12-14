@@ -9,11 +9,20 @@
 
 ---
 
+### ❌ Known Bugs
+- Interface Scale 2 is required for proper display, and your window size needs to be sufficiently large!
+- Transparent stacking of item renders
+- Do not stack too many Items in the same UI! It will cause lag.
+
+---
+
 ## ⚙ How to Use
 
 - Hotkey: "Get Target Block"
+
 ![key](https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png?raw=true)  
 - Sneak + Use "Get Target Block" to get the block with its state as an item!  
+
 ![preview](https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif?raw=true)
 ## ⚙ Commands
 - Change hand item state: `/dynaval topBottom` or `/dynaval rotate`  
