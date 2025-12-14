@@ -1,5 +1,3 @@
- 
-# 功能
 # CURSEFORGE user-manual
 > ### [简易手册](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
 # BETA WIKI
