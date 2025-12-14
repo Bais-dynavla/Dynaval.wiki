@@ -17,7 +17,7 @@ This mod lets you use blocks in different states more conveniently!
 - Tip: Sneak + Use "Get Target Block" to get the block with its state as an item!  
 
 ### Preview
-- Bind Key Screenshot: [https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png](https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png)  
+- Bind Key Screenshot: ![key](https://github.com/Bais-dynavla/ImagePublic/blob/main/bindkey.png?raw=true)  
 - Demo GIF: [https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif](https://github.com/Bais-dynavla/ImagePublic/blob/main/preview.gif)  
 
 ### Commands
