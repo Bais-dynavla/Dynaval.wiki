@@ -13,52 +13,10 @@
 > ### [自定义背包](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85)
 > ### [[计划]Schem快照]()
 &nbsp; 
-# 模组运行原理
-Dynaval的工作是通过`修改客户端跟服务器之间的交互`来是现实的，例如：
-
- ```
- 更改玩家的交互、更改客户端的发送的指令、更改客户端显示、执行预设脚本......
- ```
- > [!TIP]
- >
- > Dynaval的应用场景通常是在服务器中！执行这些操作基于`客户端发送的数据包`，以及使用一些`存在的指令`来实现的！`如果没有创造权限，你将不能使用大部分功能，同时服务器需要FAWE！`
-
-&nbsp;    
-# 特点介绍   
-
-> [!NOTE]
->
-> - [ ] 在此章中我挑选了部分功能进行介绍，如果有兴趣了解全部，可以前往WIKI查看。
-
-### 	◉特殊方块
-
-你将可以`获取方块任意状态的物品`，并且它会根据你的视线进行旋转，这些物品本身是无法直接使用的，所以需要一些指令权限，例如：`setblock`、`fill`、`sphere`、`pos1+pos2+set`。
-
-> [!WARNING]
->
-> 你必须要拥有其中一条指令的权限！建议是worldedit的sphere指令
-
-
-### 	◉动态参数
-
-假设你输入[TID]，它会`返回对准的方块ID、state`，假设此时你对准的是草方块，此时你输入指令
-`//rep [TID] sand`会等同于输入`//rep grass_block[snowy=false] sand`
-
-&nbsp;  
-## 注意事项
-
-> [!CAUTION]
->
-> 在部分服务器中，发送消息过快，会导致您被踢出服务器！
-
-&nbsp;  
-## 其它链接
 
 > [!TIP]
 >
 > 如果你觉得这个模组还不错，请帮我多多宣传它！同时，如果你在使用过程中遇到Bug可以向我的Github或者Discord进行反馈！以下是相关链接：
->
-> **Wiki**：[维基百科](https://github.com/Bais-dynavla/Dynaval/wiki/DynaVal)
 >
 > **Issues：**[问题反馈](https://github.com/Bais-dynavla/Dynaval/issues)
 >
