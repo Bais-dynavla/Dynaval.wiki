@@ -132,7 +132,6 @@
 > ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
 > ### [按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%89%E9%94%AE%E7%BB%91%E5%AE%9A)  
 > ### [颜色库](https://github.com/Bais-dynavla/Dynaval/wiki/%E9%A2%9C%E8%89%B2%E5%BA%93)
-> ### [导航图](https://github.com/Bais-dynavla/Dynaval/wiki/%E5%AF%BC%E8%88%AA%E5%9B%BE)  
 > ### [自定义背包](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85)
 
 
