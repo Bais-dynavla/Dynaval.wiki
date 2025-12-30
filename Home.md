@@ -22,6 +22,13 @@
 > You can import your own arranged inventories! This page also supports querying any CustomItem.
 
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85.jpg)
+* `/dynaval saveitem width height`
+> When using this command, please ensure your viewing angle is as shown in the figure!
+
+> Make sure your line of sight is facing the `-z direction` and that you are aiming at the top-left corner!
+* `WIDTH` : X + WIDTH
+* `HEIGHT` : Y - HEIGHT
+![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E4%BF%9D%E5%AD%98%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85.jpg)
 
 &nbsp; 
 
