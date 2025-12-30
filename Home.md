@@ -157,12 +157,8 @@
 # CURSEFORGE user-manual
 > ### [简易手册](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
 # BETA WIKI
-> ### [特殊方块](https://github.com/Bais-dynavla/Dynaval/wiki/%E7%89%B9%E6%AE%8A%E6%96%B9%E5%9D%97)  
 > ### [辅助](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%BE%85%E5%8A%A9)  
 > ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
-> ### [按键绑定](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%89%E9%94%AE%E7%BB%91%E5%AE%9A)  
-> ### [颜色库](https://github.com/Bais-dynavla/Dynaval/wiki/%E9%A2%9C%E8%89%B2%E5%BA%93)
-> ### [自定义背包](https://github.com/Bais-dynavla/Dynaval/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85)
 
 
 > [!TIP]
