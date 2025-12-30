@@ -28,6 +28,12 @@
 ## Command Shortcuts
 > Greatly boosts WorldEdit efficiency! Additionally, using shortcuts will not trigger block placement or breaking.
 
+* -: delete
+* TURE : Prevent block breaking while in use
+* UNKNOWN1 : Key Bind 1 (Cannot be empty)
+* UNKNOWN2 : Key Bind 2
+* Mouse : Side, Left, Right, Middle
+
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E6%8C%87%E4%BB%A4%E5%BF%AB%E6%8D%B7%E9%94%AE.jpg)
 
 
