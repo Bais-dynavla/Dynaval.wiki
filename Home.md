@@ -87,6 +87,8 @@
 &nbsp; 
 
 ## Dynamic Parameters
+> This GIF only uses the [TID] parameter to capture the block targeted by the camera's ray trace.
+
 * hands : ID and state of the held item
 * [BLEND] : Mixed ID of the held item and the crosshair-targeted block
 * [D] : Distance
@@ -101,7 +103,7 @@
 * [X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2] : Coordinates of Point 1 and Point 2 of the cuboid selection
 * [S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9] : Block ID corresponding to the hotbar slot
 
-> This GIF only uses the [TID] parameter to capture the block targeted by the camera's ray trace.
+
 
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0.gif)
 
