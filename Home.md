@@ -56,6 +56,8 @@
 
 ## Color Blender & Quick Color Mixing
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E6%B7%B7%E8%89%B2%E5%99%A8%E4%B8%8E%E5%BF%AB%E9%80%9F%E6%B7%B7%E8%89%B2.gif)
+# Color Management
+![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E9%A2%9C%E8%89%B2%E5%BA%93%E7%AE%A1%E7%90%86.jpg)
 
 &nbsp; 
 
