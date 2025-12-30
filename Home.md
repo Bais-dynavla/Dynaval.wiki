@@ -81,19 +81,19 @@
 &nbsp; 
 
 ## Dynamic Parameters
-* hands : 
-* [BLEND] : 
-* [D] : 
-* [+]、[-] : 
-* [SSD]、[SS] : 
-* [HITS]、[HITSI] : 
-* [D2]、[D4]、[D6] : 
-* [FX]、[FY]、[FZ] : 
-* [TX]、[TY]、[TZ] : 
-* [TID]、[TI]、[TD] : 
-* [F2TX]、[F2TY]、[F2TZ] : 
-* [X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2] : 
-* [S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9]
+* hands : ID and state of the held item
+* [BLEND] : Mixed ID of the held item and the crosshair-targeted block
+* [D] : Distance
+* [+]、[-] : Recursive parameter with an increment/decrement of 1 per recursion
+* [SSD]、[SS] : Hotbar slot value multiplied by 1 or 0.1
+* [HITS]、[HITSI] : Facing direction of the block face hit by the camera ray
+* [D2]、[D4]、[D6] : Camera orientation
+* [FX]、[FY]、[FZ] : Coordinates of the player's foot position
+* [TX]、[TY]、[TZ] : Coordinates of the camera ray's position
+* [TID]、[TI]、[TD] : ID and state of the block hit by the camera ray
+* [F2TX]、[F2TY]、[F2TZ] : Offset vector from the player's foot position to the camera ray's target position
+* [X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2] : Coordinates of Point 1 and Point 2 of the cuboid selection
+* [S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9] : Block ID corresponding to the hotbar slot
 
 > This GIF only uses the [TID] parameter to capture the block targeted by the camera's ray trace.
 
