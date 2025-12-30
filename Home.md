@@ -8,7 +8,7 @@
 > This mod requires Fabric Client-side installation only! No server installation needed!
 
 ## [KeyBinds](https://github.com/Bais-dynavla/Dynaval/wiki/KeyBind)
-## [Commands](https://github.com/Bais-dynavla/Dynaval/wiki/KeyBind)
+## [Commands](https://github.com/Bais-dynavla/Dynaval/wiki/Commands)
 
 
 ## Obtaining CustomItems & Changing States
