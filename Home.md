@@ -9,6 +9,7 @@
 
 ## [KeyBinds](https://github.com/Bais-dynavla/Dynaval/wiki/KeyBind)
 ## [Commands](https://github.com/Bais-dynavla/Dynaval/wiki/Commands)
+## [user-manual](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
 
 
 ## Obtaining CustomItems & Changing States
@@ -137,10 +138,7 @@
 
 &nbsp; 
 
-# CURSEFORGE user-manual
-> ### [简易手册](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
-# BETA WIKI
-> ### [指令](https://github.com/Bais-dynavla/Dynaval/wiki/%E6%8C%87%E4%BB%A4)  
+
 
 
 > [!TIP]
