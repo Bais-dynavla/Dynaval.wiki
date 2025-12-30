@@ -30,7 +30,7 @@
 
 * `-`: delete
 * `TURE` : Prevent block breaking while in use
-* `UNKNOWN1` : Key Bind 1 (Cannot be empty)
+* `UNKNOWN1` : Key Bind 1 (!Empty)
 * `UNKNOWN2` : Key Bind 2
 * `Mouse` : Side, Left, Right, Middle
 
