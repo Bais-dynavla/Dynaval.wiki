@@ -80,7 +80,21 @@
 
 &nbsp; 
 
-## Dynamic Parameters (See Subpage for Details)
+## Dynamic Parameters
+* hands : 
+* [BLEND] : 
+* [D] : 
+* [+]、[-] : 
+* [SSD]、[SS] : 
+* [HITS]、[HITSI] : 
+* [D2]、[D4]、[D6] : 
+* [FX]、[FY]、[FZ] : 
+* [TX]、[TY]、[TZ] : 
+* [TID]、[TI]、[TD] : 
+* [F2TX]、[F2TY]、[F2TZ] : 
+* [X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2] : 
+* [S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9]
+
 > This GIF only uses the [TID] parameter to capture the block targeted by the camera's ray trace.
 
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0.gif)
