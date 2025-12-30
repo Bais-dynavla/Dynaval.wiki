@@ -28,11 +28,11 @@
 ## Command Shortcuts
 > Greatly boosts WorldEdit efficiency! Additionally, using shortcuts will not trigger block placement or breaking.
 
-* -: delete
-* TURE : Prevent block breaking while in use
-* UNKNOWN1 : Key Bind 1 (Cannot be empty)
-* UNKNOWN2 : Key Bind 2
-* Mouse : Side, Left, Right, Middle
+* `-`: delete
+* `TURE` : Prevent block breaking while in use
+* `UNKNOWN1` : Key Bind 1 (Cannot be empty)
+* `UNKNOWN2` : Key Bind 2
+* `Mouse` : Side, Left, Right, Middle
 
 ![alt](https://github.com/Bais-dynavla/Image/blob/main/all/%E6%8C%87%E4%BB%A4%E5%BF%AB%E6%8D%B7%E9%94%AE.jpg)
 
@@ -89,19 +89,19 @@
 ## Dynamic Parameters
 > This GIF only uses the [TID] parameter to capture the block targeted by the camera's ray trace.
 
-* hands : ID and state of the held item
-* [BLEND] : Mixed ID of the held item and the crosshair-targeted block
-* [D] : Distance
-* [+]、[-] : Recursive parameter with an increment/decrement of 1 per recursion
-* [SSD]、[SS] : Hotbar slot value multiplied by 1 or 0.1
-* [HITS]、[HITSI] : Facing direction of the block face hit by the camera ray
-* [D2]、[D4]、[D6] : Camera orientation
-* [FX]、[FY]、[FZ] : Coordinates of the player's foot position
-* [TX]、[TY]、[TZ] : Coordinates of the camera ray's position
-* [TID]、[TI]、[TD] : ID and state of the block hit by the camera ray
-* [F2TX]、[F2TY]、[F2TZ] : Offset vector from the player's foot position to the camera ray's target position
-* [X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2] : Coordinates of Point 1 and Point 2 of the cuboid selection
-* [S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9] : Block ID corresponding to the hotbar slot
+* `hands` : ID and state of the held item
+* `[BLEND]` : Mixed ID of the held item and the crosshair-targeted block
+* `[D]` : Distance
+* `[+]、[-]` : Recursive parameter with an increment/decrement of 1 per recursion
+* `[SSD]、[SS]` : Hotbar slot value multiplied by 1 or 0.1
+* `[HITS]、[HITSI]` : Facing direction of the block face hit by the camera ray
+* `[D2]、[D4]、[D6]` : Camera orientation
+* `[FX]、[FY]、[FZ]` : Coordinates of the player's foot position
+* `[TX]、[TY]、[TZ]` : Coordinates of the camera ray's position
+* `[TID]、[TI]、[TD]` : ID and state of the block hit by the camera ray
+* `[F2TX]、[F2TY]、[F2TZ]` : Offset vector from the player's foot position to the camera ray's target position
+* `[X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2]` : Coordinates of Point 1 and Point 2 of the cuboid selection
+* `[S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9]` : Block ID corresponding to the hotbar slot
 
 
 
