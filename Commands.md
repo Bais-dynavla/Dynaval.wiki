@@ -1,34 +1,56 @@
-# /dynaval *
+# /dynaval * 
+_/dynaval help_
 
 * ## help 
 > Open the help interface
+
 * ## clear 
 > Clear inventory items
+
 * ## shrink 
 > Shrink the cuboid selection to an appropriate size
+
 * ## rotate 
 > Modify the facing direction of CustomItems
+
 * ## topBottom 
 > Modify the vertical state of CustomItems
+
 * ## waterlogged 
 > Modify the waterlogged state of CustomItems
+
 * ## cancel 
 > Cancel Auto Color/Auto All command
+
 * ## qgamemode 
 > Quickly switch gamemode
-* ## maxminspeed 
+
+* ## maxminspeed `cameraMinSpeed` `cameraMaxSpeed` `FlyMinSpeed` `FlyMaxSpeed` `WalkMinSpeed` `WalkMaxSpeed` 
+_walkspeed default = 0.1 , flyspeed default = 0.05_
 > Quickly switch between preset speed values
+
 * ## sendpos 
 > Send the cuboid selection points
-* ## we_cui_color 
+
+* ## we_cui_color `r` `g` `b` `a`
+_rgba range = 0-255_
 > Set the face fill color of the WorldEdit CUI cuboid selection. It will be hidden when the alpha value is 0
-* ## saveitem 
+
+* ## saveitem `width` `height`
 > Save items to the custom inventory
-* ## tofloor 
+
+* ## tofloor `minY`
+_minY default = -64_
 > Align the cuboid selection to the floor — you need to aim at the lowest block in the selection!
-* ## speed 
+
+
+* ## speed `value`
 > Set the client-side speed. It will set walking speed when on the ground, flying speed when airborne, and free camera speed when in free camera mode
+
+
+
 * ## autocolor/autoall `maxHeight` `minHieight` 
+_max/minHeight Selection Range_
 > `autocolor`Select connected blocks of the same type and enclose them with a cuboid selection 
 > `autoall`Select connected blocks (of any type) and enclose them with a cuboid selection
 
