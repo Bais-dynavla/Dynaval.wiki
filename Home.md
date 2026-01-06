@@ -115,6 +115,8 @@
 * `[TX]、[TY]、[TZ]` : Coordinates of the camera ray's position
 * `[TID]、[TI]、[TD]` : ID and state of the block hit by the camera ray
 * `[F2TX]、[F2TY]、[F2TZ]` : Offset vector from the player's foot position to the camera ray's target position
+* `[F2CX]、[F2CY]、[F2CZ]` : In Free Camera Mode, use this parameter for offsetting to paste copied content at the correct position.
+* `[COPYT2TX]、[COPYT2TY]、[COPYT2TZ]` : When copying, target the desired block; when pasting, use this parameter and target the block where you want to place the content — then the clipboard content will be pasted to the specified position.
 * `[X1]、[Y1]、[Z1]、[X2]、[Y2]、[Z2]` : Coordinates of Point 1 and Point 2 of the cuboid selection
 * `[S1]、[S2]、[S3]、[S4]、[S5]、[S6]、[S7]、[S8]、[S9]` : Block ID corresponding to the hotbar slot
 
