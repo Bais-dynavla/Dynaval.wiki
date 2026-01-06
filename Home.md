@@ -7,6 +7,7 @@
 > [!WARNING]
 > This mod requires Fabric Client-side installation only! No server installation needed!
 
+## [ConfigFile_1.21.11](https://github.com/Bais-dynavla/Dynaval/tree/1.21.11_ConfigFile)
 ## [KeyBinds](https://github.com/Bais-dynavla/Dynaval/wiki/KeyBind)
 ## [Commands](https://github.com/Bais-dynavla/Dynaval/wiki/Commands)
 ## [user-manual](https://github.com/Bais-dynavla/Dynaval/wiki/User%E2%80%90manual)
