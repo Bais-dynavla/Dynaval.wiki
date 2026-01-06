@@ -2,7 +2,7 @@
 * `Focus_View` : Rotate the camera around a target point
 * `Swap_Hotbar` : Swap Hotbar
 * `Replace_Block` : Holding to place will switch to replacement mode
-* `Quick_Command` : Prefix the command with hotkeyCommand before sending to bind the command! A slash / is included by default
+* `Quick_Command` : Execute the /dynaval quick_command command to complete the binding configuration.
 * `Config_Screen` : Open the mod function interface — each button comes with a corresponding description!
 * `Blend_Held_Item[sneak]` : Blend the colors of the held block and the targeted block
 * `Get_Custom_Item[sneak]` : Obtain CustomItems — sneaking is required by default
