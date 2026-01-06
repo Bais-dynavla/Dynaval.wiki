@@ -39,6 +39,12 @@ _rgba range = 0-255_
 * ## saveitem `width` `height`
 > Save items to the custom inventory
 
+* ## quick_command `text`
+> This is the command for binding the quick_command key that is configured in the keybinds.
+
+* ## message_hide `+/-` `text`
+> Filter out messages that contain the designated text.
+
 * ## tofloor `minY`
 _minY default = -64_
 > Align the cuboid selection to the floor — you need to aim at the lowest block in the selection!
